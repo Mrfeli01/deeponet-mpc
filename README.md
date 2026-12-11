@@ -22,7 +22,7 @@ the state over the whole 30 s horizon at any time and any position, so
 - the path constraint is imposed **exactly at its extremum**: the position and the value of the cold spot become
   decision variables, and one bound per prediction time replaces the bounds at all grid nodes, independently of
   any spatial grid,
-- a **masked evaluation** of the DeepONet keeps the prediction causal: the prediction at a time only sees the
+- a **masked evaluation** of the DeepONet: the prediction at a time only sees the
   input moves applied up to that time, so the optimizer cannot exploit a dependence of early predictions on later
   moves.
 
