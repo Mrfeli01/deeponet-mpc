@@ -140,7 +140,8 @@ Training holds one training set at a time in host memory: 20,000 runs in float16
 ## Software
 
 The networks are built and trained with PyTorch, the plant model, the integrators and the optimization problems
-are formulated with CasADi (solved with IPOPT), and the NARX MPC uses do-mpc:
+are formulated with CasADi (solved with IPOPT), and the NARX MPC uses do-mpc. Arrays are handled with NumPy, and the
+figures are made with Matplotlib in the SciencePlots style:
 
 ```bibtex
 @misc{paszke2019pytorchimperativestylehighperformance,
@@ -170,6 +171,45 @@ are formulated with CasADi (solved with IPOPT), and the NARX MPC uses do-mpc:
   volume = {140},
   pages = {105676},
   doi = {10.1016/j.conengprac.2023.105676}
+}
+
+@article{harris2020array,
+  title     = {Array programming with {NumPy}},
+  author    = {Charles R. Harris and K. Jarrod Millman and St{\'{e}}fan J. van der Walt and Ralf Gommers and
+               Pauli Virtanen and David Cournapeau and Eric Wieser and Julian Taylor and Sebastian Berg and
+               Nathaniel J. Smith and Robert Kern and Matti Picus and Stephan Hoyer and Marten H. van Kerkwijk and
+               Matthew Brett and Allan Haldane and Jaime Fern{\'{a}}ndez del R{\'{i}}o and Mark Wiebe and
+               Pearu Peterson and Pierre G{\'{e}}rard-Marchant and Kevin Sheppard and Tyler Reddy and
+               Warren Weckesser and Hameer Abbasi and Christoph Gohlke and Travis E. Oliphant},
+  year      = {2020},
+  journal   = {Nature},
+  volume    = {585},
+  number    = {7825},
+  pages     = {357--362},
+  doi       = {10.1038/s41586-020-2649-2}
+}
+
+@article{Hunter:2007,
+  author    = {Hunter, J. D.},
+  title     = {Matplotlib: A 2D graphics environment},
+  journal   = {Computing in Science \& Engineering},
+  volume    = {9},
+  number    = {3},
+  pages     = {90--95},
+  publisher = {IEEE COMPUTER SOC},
+  doi       = {10.1109/MCSE.2007.55},
+  year      = {2007}
+}
+
+@article{SciencePlots,
+  author    = {John D. Garrett},
+  title     = {{garrettj403/SciencePlots}},
+  month     = sep,
+  year      = 2021,
+  publisher = {Zenodo},
+  version   = {1.0.9},
+  doi       = {10.5281/zenodo.4106649},
+  url       = {http://doi.org/10.5281/zenodo.4106649}
 }
 ```
 
