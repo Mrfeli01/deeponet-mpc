@@ -137,6 +137,42 @@ Measured on one workstation (NVIDIA RTX 4090, 32 logical cores), as a rough guid
 
 Training holds one training set at a time in host memory: 20,000 runs in float16 are about 58 GB.
 
+## Software
+
+The networks are built and trained with PyTorch, the plant model, the integrators and the optimization problems
+are formulated with CasADi (solved with IPOPT), and the NARX MPC uses do-mpc:
+
+```bibtex
+@misc{paszke2019pytorchimperativestylehighperformance,
+      title={PyTorch: An Imperative Style, High-Performance Deep Learning Library},
+      author={Adam Paszke and Sam Gross and Francisco Massa and Adam Lerer and James Bradbury and Gregory Chanan and Trevor Killeen and Zeming Lin and Natalia Gimelshein and Luca Antiga and Alban Desmaison and Andreas Köpf and Edward Yang and Zach DeVito and Martin Raison and Alykhan Tejani and Sasank Chilamkurthy and Benoit Steiner and Lu Fang and Junjie Bai and Soumith Chintala},
+      year={2019},
+      eprint={1912.01703},
+      archivePrefix={arXiv},
+}
+
+@article{andersson_casadi_2019,
+  author = {Andersson, J. A. E. and Gillis, J. and Horn, G. and Rawlings, J. B. and Diehl, M.},
+  title = {{CasADi} -- {A} software framework for nonlinear optimization and optimal control},
+  journal = {Mathematical Programming Computation},
+  year = {2019},
+  volume = {11},
+  number = {1},
+  pages = {1--36},
+  doi = {10.1007/s12532-018-0139-4}
+}
+
+@article{fiedler_do-mpc_2023,
+  author = {Fiedler, F. and Karg, B. and Lüken, L. and Brandner, D. and Heinlein, M. and Brabender, F. and Lucia, S.},
+  title = {do-mpc: Towards {FAIR} nonlinear and robust model predictive control},
+  journal = {Control Engineering Practice},
+  year = {2023},
+  volume = {140},
+  pages = {105676},
+  doi = {10.1016/j.conengprac.2023.105676}
+}
+```
+
 ## License
 
 The code is released under the MIT License, see `LICENSE`.
