@@ -139,79 +139,13 @@ Training holds one training set at a time in host memory: 20,000 runs in float16
 
 ## Software
 
-The networks are built and trained with PyTorch, the plant model, the integrators and the optimization problems
-are formulated with CasADi (solved with IPOPT), and the NARX MPC uses do-mpc. Arrays are handled with NumPy, and the
-figures are made with Matplotlib in the SciencePlots style:
-
-```bibtex
-@misc{paszke2019pytorchimperativestylehighperformance,
-      title={PyTorch: An Imperative Style, High-Performance Deep Learning Library},
-      author={Adam Paszke and Sam Gross and Francisco Massa and Adam Lerer and James Bradbury and Gregory Chanan and Trevor Killeen and Zeming Lin and Natalia Gimelshein and Luca Antiga and Alban Desmaison and Andreas Köpf and Edward Yang and Zach DeVito and Martin Raison and Alykhan Tejani and Sasank Chilamkurthy and Benoit Steiner and Lu Fang and Junjie Bai and Soumith Chintala},
-      year={2019},
-      eprint={1912.01703},
-      archivePrefix={arXiv},
-}
-
-@article{andersson_casadi_2019,
-  author = {Andersson, J. A. E. and Gillis, J. and Horn, G. and Rawlings, J. B. and Diehl, M.},
-  title = {{CasADi} -- {A} software framework for nonlinear optimization and optimal control},
-  journal = {Mathematical Programming Computation},
-  year = {2019},
-  volume = {11},
-  number = {1},
-  pages = {1--36},
-  doi = {10.1007/s12532-018-0139-4}
-}
-
-@article{fiedler_do-mpc_2023,
-  author = {Fiedler, F. and Karg, B. and Lüken, L. and Brandner, D. and Heinlein, M. and Brabender, F. and Lucia, S.},
-  title = {do-mpc: Towards {FAIR} nonlinear and robust model predictive control},
-  journal = {Control Engineering Practice},
-  year = {2023},
-  volume = {140},
-  pages = {105676},
-  doi = {10.1016/j.conengprac.2023.105676}
-}
-
-@article{harris2020array,
-  title     = {Array programming with {NumPy}},
-  author    = {Charles R. Harris and K. Jarrod Millman and St{\'{e}}fan J. van der Walt and Ralf Gommers and
-               Pauli Virtanen and David Cournapeau and Eric Wieser and Julian Taylor and Sebastian Berg and
-               Nathaniel J. Smith and Robert Kern and Matti Picus and Stephan Hoyer and Marten H. van Kerkwijk and
-               Matthew Brett and Allan Haldane and Jaime Fern{\'{a}}ndez del R{\'{i}}o and Mark Wiebe and
-               Pearu Peterson and Pierre G{\'{e}}rard-Marchant and Kevin Sheppard and Tyler Reddy and
-               Warren Weckesser and Hameer Abbasi and Christoph Gohlke and Travis E. Oliphant},
-  year      = {2020},
-  journal   = {Nature},
-  volume    = {585},
-  number    = {7825},
-  pages     = {357--362},
-  doi       = {10.1038/s41586-020-2649-2}
-}
-
-@article{Hunter:2007,
-  author    = {Hunter, J. D.},
-  title     = {Matplotlib: A 2D graphics environment},
-  journal   = {Computing in Science \& Engineering},
-  volume    = {9},
-  number    = {3},
-  pages     = {90--95},
-  publisher = {IEEE COMPUTER SOC},
-  doi       = {10.1109/MCSE.2007.55},
-  year      = {2007}
-}
-
-@article{SciencePlots,
-  author    = {John D. Garrett},
-  title     = {{garrettj403/SciencePlots}},
-  month     = sep,
-  year      = 2021,
-  publisher = {Zenodo},
-  version   = {1.0.9},
-  doi       = {10.5281/zenodo.4106649},
-  url       = {http://doi.org/10.5281/zenodo.4106649}
-}
-```
+This work builds on
+[PyTorch](https://pytorch.org) ([Paszke et al., 2019](https://arxiv.org/abs/1912.01703)),
+[CasADi](https://web.casadi.org) ([Andersson et al., 2019](https://doi.org/10.1007/s12532-018-0139-4)) with IPOPT,
+[do-mpc](https://www.do-mpc.com) ([Fiedler et al., 2023](https://doi.org/10.1016/j.conengprac.2023.105676)),
+[NumPy](https://numpy.org) ([Harris et al., 2020](https://doi.org/10.1038/s41586-020-2649-2)),
+[Matplotlib](https://matplotlib.org) ([Hunter, 2007](https://doi.org/10.1109/MCSE.2007.55)) and
+[SciencePlots](https://github.com/garrettj403/SciencePlots) ([Garrett, 2021](https://doi.org/10.5281/zenodo.4106649)).
 
 ## License
 
