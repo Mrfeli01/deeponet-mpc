@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Deep operator based predictive control with exact spatial path constraints (code)"
+authors:                                   # the author of the code
+  - family-names: Brabender
+    given-names: Felix
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Deep operator based predictive control with exact spatial path constraints"
+  authors:
+    - family-names: Brabender
+      given-names: Felix
+    - family-names: Arcila-Osorio
+      given-names: Mateo
+    - family-names: Lucia
+      given-names: Sergio
+    - family-names: Ocampo-Martinez
+      given-names: Carlos
+  conference:
+    name: "IFAC NMPC 2027"
+  notes: "Submitted"

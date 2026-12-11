@@ -1,0 +1,73 @@
+{
+ "architecture": {
+  "type": "DeepONetWindow",
+  "branch_layers": [
+   400,
+   400
+  ],
+  "trunk_layers": [
+   120,
+   120
+  ],
+  "activation": "silu",
+  "hard_start": false,
+  "stage_basis": false,
+  "branch_points_per_stage": 25,
+  "basis_size": 50,
+  "nodes_per_stage": 100,
+  "window_seconds": 30,
+  "signal_ranges": [
+   [
+    0.0017999999690800905,
+    0.002400000113993883
+   ],
+   [
+    0.008500000461935997,
+    0.01119999960064888
+   ],
+   [
+    760.0,
+    910.0
+   ],
+   [
+    3.5,
+    8.5
+   ],
+   [
+    0.5,
+    1.0
+   ]
+  ],
+  "network_signals": [
+   "F_EtOH",
+   "F_H2O",
+   "T_in",
+   "P_in",
+   "Pe_scale"
+  ],
+  "n_parameters": 562138
+ },
+ "training": {
+  "steps": 300000,
+  "batch_size": 512,
+  "learning_rate": 0.002,
+  "weight_decay": 1e-06,
+  "warmup_steps": 500,
+  "final_learning_rate_fraction": 0.01,
+  "gradient_clip_norm": 1.0,
+  "perturbed_fraction": 0.0,
+  "validation_every": 500,
+  "seed": 0,
+  "step_loss_weight": 0.0,
+  "physics_weight": 0.0,
+  "physics_batch": 128,
+  "causality_weight": 0.0
+ },
+ "storage_dtype": "torch.float16",
+ "training_folders": [
+  "train_n100_20000traj_15min_Ts1s_k1-1_Pe0.5-1_moves6s_p0.5_max30_seed900000",
+  "train2_n100_20000traj_15min_Ts1s_k1-1_Pe0.5-1_moves6s_p0.5_max30_seed920000",
+  "train3_n100_20000traj_15min_Ts1s_k1-1_Pe0.5-1_moves6s_p0.5_max30_seed960000"
+ ],
+ "validation_folder": "validation_n100_30traj_15min_Ts1s_k1-1_Pe0.5-1_moves6s_p0.5_max30_seed940000"
+}

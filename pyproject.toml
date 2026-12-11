@@ -1,0 +1,32 @@
+[project]
+name = "closed-loop-ifac"
+version = "0.1.0"
+description = "DeepONet MPC with exact spatial path constraints for an ethanol steam-reforming membrane reactor, and the NARX MPC benchmark"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "casadi>=3.6",            # physical model, plant integrator, MPCs (IPOPT)
+    "numpy>=2.0",
+    "scipy>=1.13",            # splines, tests
+    "matplotlib>=3.9",
+    "scienceplots>=2.1",      # every figure uses plt.style.use("science")
+    "torch>=2.6",             # DeepONet and NARX networks
+    "pytest>=8.0",            # tests/
+    "do-mpc>=4.6",            # the NARX MPC
+]
+
+[tool.uv]
+# a collection of scripts, not an installable package
+package = false
+
+# PyTorch with CUDA 12.4 from the PyTorch index (PyPI only has CPU wheels for Windows).
+# On a machine without an NVIDIA GPU, delete these two tables to get the CPU build from PyPI.
+[tool.uv.sources]
+torch = { index = "pytorch-cu124" }
+
+[[tool.uv.index]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
